@@ -1,0 +1,13 @@
+/target
+node_modules/
+dist/
+# el bloqueo de npm es un subproducto local: el proyecto usa pnpm
+package-lock.json
+# configuración local de cargo (ruta de compilación fuera de OneDrive)
+/.cargo/config.toml
+*.log
+ejemplos/**
+plan.md
+FIRMA-DE-CODIGO.md
+.tools/
+ISSUES.md
